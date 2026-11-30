@@ -11,7 +11,7 @@ Technical Growth Specialist at [Puzzl Media](https://puzzl.co.za), a software de
 - **Paid media:** run Puzzl's campaigns across LinkedIn Ads and Google Ads Search, with weekly reporting. The first LinkedIn campaign drew 90 clicks against LinkedIn's forecast of 35 to 71, at a cost per click 21% below the forecast range, unlocking a matched ad credit; the second tested three headlines, and the winner's click rate was 1.8x the weakest. Its readout traced the drop-off to after the click, so the next step is fixing the mobile landing page, not buying more clicks. Google Ads Search runs on phrase and exact match with shared negatives; I cut cost per click 22% by pausing a campaign that reached AI tool users rather than buyers and moving its budget to the searches that bring leads
 - **Lead handling:** inbound leads taken from first reply to discovery call, logged by source and search term, with qualified opportunities handed to the founder
 - **Directory presence:** rebuilt Puzzl's listings (Google Business Profile, Clutch, DesignRush) around one positioning, with a compliant review plan
-- **Publishing pipeline:** every piece peer-reviewed by an engineer before release, with the engineers' own case studies going through the same Git-based workflow (staged reviews, structured frontmatter)
+- **Publishing pipeline:** 10 articles since August, every piece peer-reviewed by an engineer before release, with the engineers' own case studies going through the same Git-based workflow (staged reviews, structured frontmatter)
 - **Market & opportunity research:** a target-company pipeline tiered on dated, sourced triggers, and new revenue streams, from services and products to new markets, tested before any spend, each ending in a clear go or no-go call, plus first-party demand evidence from search and enquiry data for new product research
 - **Automation:** AI-assisted workflows that turn engineering work into structured drafts and adapt articles for LinkedIn, Medium, X, Instagram and TikTok
 
@@ -25,6 +25,7 @@ Technical Growth Specialist at [Puzzl Media](https://puzzl.co.za), a software de
 
 Technical articles and research I write for Puzzl Media, each peer-reviewed by an engineer or the founder:
 
+- [Why Software Projects Fail: Warning Signs to Spot Early](https://puzzl.co.za/projects/articles/why-software-projects-fail)
 - [AI Is Writing More Code. Is It Making Better Software?](https://puzzl.co.za/projects/articles/ai-writing-more-code-better-software)
 - [Optimising Your Website for AI Search in 2026: What Actually Matters](https://puzzl.co.za/projects/articles/optimising-your-website-for-ai-search-2026)
 - [The Real Cost of Software Development in 2026: Where the Budget Actually Goes](https://puzzl.co.za/projects/articles/real-cost-of-software-development-2026)
