@@ -17,7 +17,7 @@ Technical Growth Specialist at [Puzzl Media](https://puzzl.co.za), a software de
 
 ## Portfolio
 
-- [GA4 Funnel Audit](https://github.com/NooruddinHargey/GA4-Ecommerce-Funnel-Audit): audit of a GA4 ecommerce funnel that found three tracking breaks, rebuilt the funnel from trusted windows and sized the first test. *BigQuery, SQL, Python*
+- [GA4 Funnel Audit](https://github.com/NooruddinHargey/GA4-Ecommerce-Funnel-Audit): audit of a GA4 ecommerce funnel that found three tracking breaks, including weeks of checkouts logged without carts. Rebuilt the funnel from trusted date windows, corrected the new-visitor checkout-to-payment rate from a reported 44% to an actual 64%, and sized the first A/B test. BigQuery, SQL, Python
 - [Subscription Growth & Churn Analysis (2020 to 2026)](https://github.com/NooruddinHargey/Subscription-Growth-Churn-Analysis-2020-2026): growth, churn and retention for 20 subscription providers across four sectors. *Tableau, Excel, SQL*
 - [Vehicle Sales Dashboard 2025](https://github.com/NooruddinHargey/Vehicle-Sales-Dashboard-2025): interactive dashboard on South African vehicle sales. *Tableau, SQL*
 
