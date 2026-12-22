@@ -5,7 +5,7 @@ Technical Growth Specialist at [Puzzl Media](https://puzzl.co.za), a software de
 ## What I work on
 
 - **Technical SEO & search intent:** every article planned around what a decision-maker is trying to resolve; grew indexed pages from 29 to a peak of 83, diagnosed a core-update impression drop as lost overseas reach rather than lost traffic, root-caused two articles Google had never indexed, audited internal linking across the site, and use paid-search conversion data to steer organic content
-- **AI search optimisation (GEO/AEO):** articles, pages, posts and ad copy structured answer-first and question-led so AI assistants can retrieve and cite them; structured tests of how ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews surface software studios, in two rounds of logged runs (September and November 2026) that trace which sources assistants cite, plus Search Console question-query analysis to find where Puzzl appears but isn't clicked
+- **AI search optimisation (GEO/AEO):** articles, pages, posts and ad copy structured answer-first and question-led so AI assistants can retrieve and cite them; structured tests of how ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews surface software studios, in two rounds of logged runs (September and November 2026) that trace which sources assistants cite, plus Search Console question-query analysis to find where Puzzl appears but isn't clicked, and Bing Webmaster Tools AI citation tracking
 - **Distribution & channel strategy:** long-term strategy across LinkedIn, X, Instagram, TikTok and new channels as they launch, built on a company-plus-personal LinkedIn model, UTM-tagged X, curated Medium and developer newsletters; engaged website visits nearly tripled in the first ten weeks, and an engineer's case study featured in Ruby Weekly drew readers averaging 148 seconds on the page. I also manage the company page's community, answering technical comments with the authoring engineer
 - **CRO & measurement:** GA4 lead events tested in Google Tag Manager across every enquiry form and imported as the single Google Ads conversion, with keyword-level lead attribution, spam filtering and enquiry logging
 - **Paid media:** run Puzzl's campaigns across LinkedIn Ads and Google Ads Search, with weekly reporting. The first LinkedIn campaign drew 90 clicks against LinkedIn's forecast of 35 to 71, at a cost per click 21% below the forecast range, unlocking a matched ad credit; the second tested three headlines, and the winner's click rate was 1.8x the weakest. Its readout traced the drop-off to after the click, so the next step is fixing the mobile landing page, not buying more clicks. Google Ads Search brought in 11 leads against a forecast of 1 to 7 at half the forecast cost per click, mostly from cost searches, with two qualified through discovery calls, running on phrase and exact match with shared negatives; I cut cost per click 22% by pausing a campaign that reached AI tool users rather than buyers and moving its budget to the searches that bring leads, and the results now set the paid-search baseline for a 2027 channel review
@@ -38,7 +38,7 @@ Technical articles and research I write for Puzzl Media, each peer-reviewed by a
 
 ## Toolkit
 
-**Growth & SEO:** Keyword research & search intent mapping · Search Console · GA4 · Google Tag Manager · A/B testing & CRO · AI search optimisation (GEO/AEO) & audits · Paid media (Google Ads Search, LinkedIn Ads, Meta) · UTM tracking · Technical writing & Git-based publishing · Buffer · AI-assisted workflows & automation
+**Growth & SEO:** Keyword research & search intent mapping · Search Console · Bing Webmaster Tools · GA4 · Google Tag Manager · A/B testing & CRO · AI search optimisation (GEO/AEO) & audits · Paid media (Google Ads Search, LinkedIn Ads, Meta) · UTM tracking · Technical writing & Git-based publishing · Buffer · AI-assisted workflows & automation
 
 **Data & analytics:** SQL (SQL Server, BigQuery) · Python · Power BI · Tableau · Grafana · Excel (Advanced)
 
@@ -48,7 +48,7 @@ Technical articles and research I write for Puzzl Media, each peer-reviewed by a
 
 ## Currently
 
-Running Puzzl's paid search and social campaigns, connecting paid-search conversion data to organic content, building its growth function and leading a 2027 review of paid and organic channels. Deepening AI search optimisation (GEO/AEO): structuring content so AI assistants retrieve and cite it, and measuring what actually drives visibility and enquiries as AI becomes how buyers find software.
+Running Puzzl's paid search and social campaigns, connecting paid-search conversion data to organic content, building its growth function and leading a 2027 review of paid and organic channels. Deepening AI search optimisation (GEO/AEO) as a 2027 search discoverability programme across SEO, answer features, AI assistants and local search, measured quarterly on what actually drives visibility and qualified enquiries.
 
 ## Connect
 
