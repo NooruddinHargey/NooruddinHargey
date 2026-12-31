@@ -42,7 +42,7 @@ Technical articles and research I write for Puzzl Media, each peer-reviewed by a
 
 **Data & analytics:** SQL (SQL Server, BigQuery) · Python · Power BI · Tableau · Grafana · Excel (Advanced)
 
-**Methods:** Opportunity validation · Unit economics & break-even · Company & market research · Segmentation · Funnel & churn analysis · Lead qualification · Dashboard development
+**Methods:** Opportunity validation · Unit economics & break-even · Company, market & competitor research · Segmentation · Funnel & churn analysis · Lead qualification · Dashboard development
 
 **Certified:** Google Analytics (Skillshop, 2026) · Power BI Essential Training (LinkedIn Learning, 2026) · Data Forecasting with Claude (LinkedIn Learning, 2026)
 
